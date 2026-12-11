@@ -8,6 +8,7 @@
 #define WIDTH 128
 #define HEIGHT 64
 #define BYTES_PER_COL (HEIGHT / 8)  // 8
+
 void split_xbm_into_columns(const uint8_t *xbm, uint8_t *columns, int width, int height) {
     for (int x = 0; x < width; x++) {
         for (int y_byte = 0; y_byte < height / 8; y_byte++) {
